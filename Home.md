@@ -7,4 +7,6 @@ Welcome to the alfa-react wiki!
 <pre>
 sample <b>sample</b> sample
 </pre>
+
+`sample`**`sample`**`sample`
 ```
