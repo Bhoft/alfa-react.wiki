@@ -17,3 +17,7 @@ sample <b>sample</b> sample
 <pre><code>
 code block <b>bold in code</b> code block
 </code></pre>
+
+<pre>
+code block <b>bold in code</b> code block
+</pre>
