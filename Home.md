@@ -13,3 +13,7 @@ sample <b>sample</b> sample
 
 
 `sample`**`sample`**`sample`
+
+<pre><code>
+code block <b>bold in code</b> code block
+</code></pre>
