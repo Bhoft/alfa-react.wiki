@@ -21,3 +21,7 @@ code block <b>bold in code</b> code block
 <pre>
 code block <b>bold in code</b> code block
 </pre>
+
+<code>
+code block <b>bold in code</b> code block
+</code>
